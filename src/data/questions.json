@@ -1,0 +1,4508 @@
+[
+  {
+    "id": 1000,
+    "question": "Which task is supported by the use of Access History in Snowflake?",
+    "options": [
+      "A. Data backups",
+      "B. Cost monitoring",
+      "C. Compliance auditing",
+      "D. Performance optimization"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1001,
+    "question": "Which feature of Snowflake’s Continuous Data Protection (CDP) has associated costs?",
+    "options": [
+      "A. Fail-safe",
+      "B. Network policies",
+      "C. End-to-end encryption",
+      "D. Multi-Factor Authentication (MFA)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1002,
+    "question": "When enabling access to unstructured data, which URL permits temporary access to a staged file without the need to grant privileges to the stage or to issue access tokens?",
+    "options": [
+      "A. File URL",
+      "B. Scoped URL",
+      "C. Relative URL",
+      "D. Pre-Signed URL"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1003,
+    "question": "Which Snowflake function is maintained separately from the data and helps to support features such as Time Travel, Secure Data Sharing, and pruning?",
+    "options": [
+      "A. Column compression",
+      "B. Data clustering",
+      "C. Micro-partitioning",
+      "D. Metadata management"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1004,
+    "question": "A tag object has been assigned to a table (TABLE_A) in a schema within a Snowflake database. Which CREATE object statement will automatically assign the TABLE_A tag to a target object?",
+    "options": [
+      "A. CREATE TABLE [table_name] LIKE TABLE_A;",
+      "B. CREATE VIEW [view_name] AS SELECT * FROM TABLE_A;",
+      "C. CREATE TABLE [table_name] AS SELECT * FROM TABLE_A;",
+      "D. CREATE MATERIALIZED VIEW [view_name] AS SELECT * FROM TABLE_A;"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1005,
+    "question": "In addition to performing all the standard steps to share data, which privilege must be granted on each database referenced by a secure view in order to be shared?",
+    "options": [
+      "A. READ",
+      "B. REFERENCES",
+      "C. REFERENCE_USAGE",
+      "D. USAGE"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1006,
+    "question": "Which function can be used with the COPY INTO [LOCATION] statement to convert rows from a relational table to a single VARIANT column, and to unload rows into a JSON file?",
+    "options": [
+      "A. FLATTEN",
+      "B. OBJECT_AS",
+      "C. OBJECT_CONSTRUCT",
+      "D. TO_VARIANT"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1007,
+    "question": "Which type of role can be granted to a share?",
+    "options": [
+      "A. Account role",
+      "B. Custom role",
+      "C. Database role",
+      "D. Secondary role"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1008,
+    "question": "When unloading data with the COPY INTO [location] command, what is the purpose of the PARTITION BY parameter option?",
+    "options": [
+      "A. To sort the contents of the output file by the specified expression.",
+      "B. To delimit the records in the output file using the specified expression.",
+      "C. To include a new column in the output using the specified window function expression.",
+      "D. To split the output into multiple files, one for each distinct value of the specified expression."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1009,
+    "question": "What are potential impacts of storing non-native values like dates and timestamps in a VARIANT column in Snowflake?",
+    "options": [
+      "A. Faster query performance and increased storage consumption",
+      "B. Slower query performance and increased storage consumption",
+      "C. Faster query performance and decreased storage consumption",
+      "D. Slower query performance and decreased storage consumption"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1010,
+    "question": "Which views are included in the DATA_SHARING_USAGE schema? (Choose two.)",
+    "options": [
+      "A. ACCESS_HISTORY",
+      "B. DATA_TRANSFER_HISTORY",
+      "C. WAREHOUSE_METERING_HISTORY",
+      "D. MONETIZED_USAGE_DAILY",
+      "E. LISTING_TELEMETRY_DAILY"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1011,
+    "question": "What does a table with a clustering depth of 1 mean in Snowflake?",
+    "options": [
+      "A. The table has only 1 micro-partition.",
+      "B. The table has 1 overlapping micro-partition.",
+      "C. The table has no overlapping micro-partitions.",
+      "D. The table has no micro-partitions."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1012,
+    "question": "Which Snowflake object contains all the information required to share a database?",
+    "options": [
+      "A. Private listing",
+      "B. Secure view",
+      "C. Sequence",
+      "D. Share"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1013,
+    "question": "What is the PRIMARY factor that determines the cost of using a virtual warehouse in Snowflake?",
+    "options": [
+      "A. The type of SQL statements executed",
+      "B. The number of tables or databases queried",
+      "C. The amount of data stored in the warehouse",
+      "D. The length of time the compute resources in each cluster run"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1014,
+    "question": "Which function generates a Snowflake-hosted file URL to a staged file using the stage name and relative file path as inputs, with a file URL that does not expire?",
+    "options": [
+      "A. BUILD_SCOPED_FILE_URL",
+      "B. BUILD_STAGE_FILE_URL",
+      "C. GET_ABSOLUTE_PATH",
+      "D. GET_PRESIGNED_URL"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1015,
+    "question": "When a Snowflake user loads CSV data from a stage, which COPY INTO [table] command guideline should they follow?",
+    "options": [
+      "A. The CSV field delimiter must be a comma character (‘,’).",
+      "B. The number of columns in each row should be consistent.",
+      "C. The data file in the stage must be in a compressed format.",
+      "D. The data file must have the same number of columns as the target table."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1016,
+    "question": "A user creates a stage using the following command: CREATE STAGE mystage - DIRECTORY = (ENABLE = TRUE) FILE_FORMAT = myformat; What will be the outcome?",
+    "options": [
+      "A. A stage with a directory table set to automatically refresh will be created.",
+      "B. A stage with a directory table that has metadata that must be manually refreshed will be created.",
+      "C. An error will be received stating that the storage location for the stage must be identified when creating a stage with a directory table.",
+      "D. The command will fail to run because the name of the directory table is not specified."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1017,
+    "question": "Which statistics on a Query Profile reflect the efficiency of the query pruning? (Choose two.)",
+    "options": [
+      "A. Partitions scanned",
+      "B. Partitions total",
+      "C. Bytes scanned",
+      "D. Bytes spilled",
+      "E. Bytes written"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,B"
+  },
+  {
+    "id": 1018,
+    "question": "Which operation can be performed on Snowflake external tables?",
+    "options": [
+      "A. INSERT",
+      "B. JOIN",
+      "C. RENAME",
+      "D. ALTER"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1019,
+    "question": "A user wants to access files stored in a stage without authenticating into Snowflake. Which type of URL should be used?",
+    "options": [
+      "A. File URL",
+      "B. Staged URL",
+      "C. Scoped URL",
+      "D. Pre-signed URL"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1020,
+    "question": "Which table function is used to view all errors encountered during a previous data load?",
+    "options": [
+      "A. VALIDATE",
+      "B. INFER_SCHEMA",
+      "C. GENERATOR",
+      "D. QUERY_HISTORY"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1021,
+    "question": "What is the MINIMUM size requirement when creating a Snowpark-optimized virtual warehouse?",
+    "options": [
+      "A. X-Small",
+      "B. Small",
+      "C. Medium",
+      "D. Large"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1022,
+    "question": "Which role has the ability to create and manage users and roles?",
+    "options": [
+      "A. ORGADMIN",
+      "B. USERADMIN",
+      "C. SYSADMIN",
+      "D. SECURITYADMIN"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1023,
+    "question": "What issues can be identified and troubleshooted using the Query Profile? (Choose two.)",
+    "options": [
+      "A. Full index scans",
+      "B. Cartesian products",
+      "C. Insufficient privileges",
+      "D. Queries too large to fit in memory",
+      "E. Virtual warehouse credit consumption"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,D"
+  },
+  {
+    "id": 1024,
+    "question": "What happens to the objects in a reader account when the DROP MANAGED ACCOUNT command is executed?",
+    "options": [
+      "A. The objects are dropped.",
+      "B. The objects enter the Fail-safe period.",
+      "C. The objects enter the Time Travel period.",
+      "D. The objects are immediately moved to the provider account."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1025,
+    "question": "What function can be used with the recursive argument to return a list of distinct key names in all nested elements in an object?",
+    "options": [
+      "A. FLATTEN",
+      "B. GET_PATH",
+      "C. CHECK_JSON",
+      "D. PARSE_JSON"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1026,
+    "question": "What does Snowflake recommend when planning virtual warehouse usage for a data load?",
+    "options": [
+      "A. Load the fewest possible number of large files.",
+      "B. Dedicate a separate warehouse for loading data.",
+      "C. Increase the size of the warehouse used.",
+      "D. Use several single-cluster warehouses."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1027,
+    "question": "Which Snowflake database object can be used to track data changes made to table data?",
+    "options": [
+      "A. Tag",
+      "B. Task",
+      "C. Stream",
+      "D. Stored procedure"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1028,
+    "question": "Who can activate and enforce a network policy for all users in a Snowflake account? (Choose two.)",
+    "options": [
+      "A. A user with an USERADMIN or higher role",
+      "B. A user with a SECURITYADMIN or higher role",
+      "C. A role that has been granted the ATTACH POLICY privilege",
+      "D. A role that has the NETWORK_POLICY account parameter set",
+      "E. A role that has the OWNERSHIP of the network policy"
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,C"
+  },
+  {
+    "id": 1029,
+    "question": "How can a data provider share their Snowflake data? (Choose two.)",
+    "options": [
+      "A. External table",
+      "B. Snowpark API",
+      "C. Direct share",
+      "D. External function",
+      "E. Snowflake Marketplace listing"
+    ],
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,E"
+  },
+  {
+    "id": 1030,
+    "question": "What will prevent unauthorized access to a Snowflake account from an unknown source?",
+    "options": [
+      "A. Network policy",
+      "B. End-to-end encryption",
+      "C. Multi-Factor Authentication (MFA)",
+      "D. Role-Based Access Control (RBAC)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1031,
+    "question": "Which query type is supported for implementing the search optimization service?",
+    "options": [
+      "A. Queries with column concatenation",
+      "B. Substring search queries on external tables",
+      "C. String searches on columns using the COLLATE function",
+      "D. Geography value column searches using geospatial functions"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1032,
+    "question": "What Snowflake feature provides a data hub for secure data collaboration, with a selected group of invited members?",
+    "options": [
+      "A. Data Replication",
+      "B. Secure Data Sharing",
+      "C. Data Exchange",
+      "D. Snowflake Marketplace"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1033,
+    "question": "Which semi-structured data function interprets an input string as a JSON document that produces a VARIANT value?",
+    "options": [
+      "A. PARSE_JSON",
+      "B. CHECK_JSON",
+      "C. JSON_EXTRACT_PATH_TEXT",
+      "D. PARSE_XML"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1034,
+    "question": "Which Snowflake data types can be used to build nested hierarchical data? (Choose two.)",
+    "options": [
+      "A. INTEGER",
+      "B. OBJECT",
+      "C. VARIANT",
+      "D. VARCHAR",
+      "E. LIST"
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,C"
+  },
+  {
+    "id": 1035,
+    "question": "Which statistics can be used to identify queries that have inefficient pruning? (Choose two.)",
+    "options": [
+      "A. Bytes scanned",
+      "B. Bytes written to result",
+      "C. Partitions scanned",
+      "D. Partitions total",
+      "E. Percentage scanned from cache"
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,D"
+  },
+  {
+    "id": 1036,
+    "question": "Which element in the Query Profile interface shows the relationship between the nodes in the execution of a query?",
+    "options": [
+      "A. Node List",
+      "B. Steps",
+      "C. Overview",
+      "D. Operator Tree"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1037,
+    "question": "What will happen if a Snowflake user suspends the updates to a materialized view?",
+    "options": [
+      "A. The queries on that view will generate an error message.",
+      "B. The queries on that view will return the last stored data.",
+      "C. The queries on that view will return the data using Time Travel.",
+      "D. The queries on that view will return the data with a warning message."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1038,
+    "question": "Which Snowflake function will parse a JSON-null into a SQL-null?",
+    "options": [
+      "A. TO_CHAR",
+      "B. TO_VARIANT",
+      "C. TO_VARCHAR",
+      "D. STRIP_NULL_VALUE"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1039,
+    "question": "Which Snowflake command can be used to unload the result of a query to a single file?",
+    "options": [
+      "A. Use COPY INTO [external stage] followed by a GET command to download the file.",
+      "B. Use COPY INTO [internal stage] followed by a PUT command to download the file.",
+      "C. Use COPY INTO [internal stage] with SINGLE = TRUE followed by a GET command to download the file.",
+      "D. Use COPY INTO [external stage] with SINGLE = TRUE followed by a PUT command to download the file."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1040,
+    "question": "How are micro-partitions enabled on Snowflake tables?",
+    "options": [
+      "A. Micro-partitioning requires a cluster key on a table.",
+      "B. Micro-partitioning is automatically performed on a table.",
+      "C. Micro-partitioning requires the use of the search optimization service.",
+      "D. Micro-partitioning is defined by the user when a table is created."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1041,
+    "question": "What persistent data structures are used by the search optimization service to improve the performance of point lookups?",
+    "options": [
+      "A. Micro-partitions",
+      "B. Clustering keys",
+      "C. Equality searches",
+      "D. Search access paths"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1042,
+    "question": "Which Snowflake feature provides increased login security for users connecting to Snowflake that is powered by Duo Security service?",
+    "options": [
+      "A. OAuth",
+      "B. Network policies",
+      "C. Single Sign-On (SSO)",
+      "D. Multi-Factor Authentication (MFA)"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1043,
+    "question": "A user with which privileges can create or manage other users in a Snowflake account? (Choose two.)",
+    "options": [
+      "A. GRANT",
+      "B. SELECT",
+      "C. MODIFY",
+      "D. OWNERSHIP",
+      "E. CREATE USER"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1044,
+    "question": "Which items are considered schema objects in Snowflake? (Choose two.)",
+    "options": [
+      "A. Pipe",
+      "B. File format",
+      "C. Resource monitor",
+      "D. Storage integration",
+      "E. Virtual warehouse"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,B"
+  },
+  {
+    "id": 1045,
+    "question": "What does SnowCD help Snowflake users to do?",
+    "options": [
+      "A. Copy data into files.",
+      "B. Manage different databases and schemas.",
+      "C. Troubleshoot network connections to Snowflake.",
+      "D. Write SELECT queries to retrieve data from external tables."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1046,
+    "question": "Awarding a user which privileges on all virtual warehouses is equivalent to granting the user the global MANAGE WAREHOUSES privilege?",
+    "options": [
+      "A. MODIFY, MONITOR and OPERATE privileges",
+      "B. OWNERSHIP and USAGE privileges",
+      "C. APPLYBUDGET and AUDIT privileges",
+      "D. MANAGE LISTING AUTOFULFILLMENT and RESOLVE ALL privileges"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1047,
+    "question": "A Snowflake account has activated federated authentication. What will occur when a user with a password that was defined by Snowflake attempts to log in to Snowflake?",
+    "options": [
+      "A. The user will be unable to enter a password.",
+      "B. The user will encounter an error, and will not be able to log in.",
+      "C. The user will be able to log into Snowflake successfully.",
+      "D. After entering the username and password, the user will be redirected to an Identity Provider (IdP) login page."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1048,
+    "question": "Which solution improves the performance of point lookup queries that return a small number of rows from large tables using highly selective filters?",
+    "options": [
+      "A. Automatic clustering",
+      "B. Materialized views",
+      "C. Query acceleration service",
+      "D. Search optimization service"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1049,
+    "question": "What does a Notify & Suspend action for a resource monitor do?",
+    "options": [
+      "A. Send an alert notification to all account users who have notifications enabled.",
+      "B. Send an alert notification to all virtual warehouse users when thresholds over 100% have been met.",
+      "C. Send a notification to all account administrators who have notifications enabled, and suspend all assigned warehouses after all statements\nbeing executed by the warehouses have completed.",
+      "D. Send a notification to all account administrators who have notifications enabled, and suspend all assigned warehouses immediately,\ncanceling any statements being executed by the warehouses."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1050,
+    "question": "When working with a managed access schema, who has the OWNERSHIP privilege of any tables added to the schema?",
+    "options": [
+      "A. The database owner",
+      "B. The object owner",
+      "C. The schema owner",
+      "D. The Snowflake user's role"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1051,
+    "question": "How can a Snowsight user change a Standard virtual warehouse to a Snowpark-optimized virtual warehouse?",
+    "options": [
+      "A. Use the ALTER WAREHOUSE command on an active Standard virtual warehouse.",
+      "B. Use the ALTER WAREHOUSE command on an active Snowpark-optimized warehouse.",
+      "C. Use the ALTER WAREHOUSE command on a suspended Standard virtual warehouse.",
+      "D. Use the ALTER WAREHOUSE command on a suspended Snowpark-optimized warehouse."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1052,
+    "question": "According to best practices, which table type should be used if the data can be recreated outside of Snowflake?",
+    "options": [
+      "A. Permanent table",
+      "B. Temporary table",
+      "C. Transient table",
+      "D. Volatile table"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1053,
+    "question": "Which function unloads data from a relational table to JSON?",
+    "options": [
+      "A. TO_OBJECT",
+      "B. TO_JSON",
+      "C. TO_VARIANT",
+      "D. OBJECT_CONSTRUCT"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1054,
+    "question": "What is the purpose of the STRIP_NULL_VALUES file format option when loading semi-structured data files into Snowflake?",
+    "options": [
+      "A. It removes null values from all columns in the data.",
+      "B. It converts null values to empty strings during loading.",
+      "C. It skips rows with null values during the loading process.",
+      "D. It removes object or array elements containing null values."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1055,
+    "question": "Which Snowflake edition enables data sharing only through Snowflake Support?",
+    "options": [
+      "A. Virtual Private Snowflake",
+      "B. Business Critical",
+      "C. Enterprise",
+      "D. Standard"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1056,
+    "question": "What is the primary purpose of partitioning staged data files for regular data loads?",
+    "options": [
+      "A. To improve the performance of data loads",
+      "B. To compress the data for efficient storage",
+      "C. To encrypt the data for enhanced security",
+      "D. To organize the data into subfolders for easy browsing"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1057,
+    "question": "What is the minimum Snowflake Edition that supports secure storage of Protected Health Information (PHI) data?",
+    "options": [
+      "A. Standard Edition",
+      "B. Enterprise Edition",
+      "C. Business Critical Edition",
+      "D. Virtual Private Snowflake Edition"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1058,
+    "question": "What can a Snowflake user do to reduce queuing on a multi-cluster virtual warehouse?",
+    "options": [
+      "A. Increase the warehouse size.",
+      "B. Use an economy scaling policy.",
+      "C. Increase the maximum number of clusters.",
+      "D. Convert the warehouse to a Snowpark-optimized warehouse."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1059,
+    "question": "Which statements describe benefits of Snowflake's separation of compute and storage? (Choose two.)",
+    "options": [
+      "A. The separation allows independent scaling of computing resources.",
+      "B. The separation ensures consistent data encryption across all virtual data warehouses.",
+      "C. The separation supports automatic conversion of semi-structured data into structured data for advanced data analysis.",
+      "D. Storage volume growth and compute usage growth can be tightly coupled.",
+      "E. Compute can be scaled up or down without the requirement to add more storage."
+    ],
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,E"
+  },
+  {
+    "id": 1060,
+    "question": "What should be used to show the status of partial data loads and loading errors?",
+    "options": [
+      "A. The COPY_HISTORY function",
+      "B. The QUERY_HISTORY function",
+      "C. The ACCESS_HISTORY view",
+      "D. The WAREHOUSE_LOAD_HISTORY function"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1061,
+    "question": "What transformations are supported when loading data into a table using the COPY INTO [table] command? (Choose two.)",
+    "options": [
+      "A. Column reordering",
+      "B. Column omission",
+      "C. JOIN function",
+      "D. FLATTEN function",
+      "E. GROUP BY function"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,B"
+  },
+  {
+    "id": 1062,
+    "question": "Which object can be used with Secure Data Sharing?",
+    "options": [
+      "A. View",
+      "B. Materialized view",
+      "C. External table",
+      "D. User-Defined Function (UDF)"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1063,
+    "question": "Which parameter can be set at the account level to set the minimum number of days for which Snowflake retains historical data in Time Travel?",
+    "options": [
+      "A. DATA_RETENTION_TIME_IN_DAYS",
+      "B. MAX_DATA_EXTENSION_TIME_IN_DAYS",
+      "C. MIN_DATA_RETENTION_TIME_IN_DAYS",
+      "D. MAX_CONCURRENCY_LEVEL"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1064,
+    "question": "Which commands are restricted in owner's rights stored procedures? (Choose two.)",
+    "options": [
+      "A. SHOW",
+      "B. MERGE",
+      "C. INSERT",
+      "D. DELETE",
+      "E. DESCRIBE"
+    ],
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,E"
+  },
+  {
+    "id": 1065,
+    "question": "What is the relationship between a Query Profile and a virtual warehouse?",
+    "options": [
+      "A. A Query Profile can help users right-size virtual warehouses.",
+      "B. A Query Profile defines the hardware specifications of the virtual warehouse.",
+      "C. A Query Profile can help determine the number of virtual warehouses available.",
+      "D. A Query Profile automatically scales the virtual warehouse based on the query complexity."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1066,
+    "question": "Which transformation is supported by a COPY INTO [table] command?",
+    "options": [
+      "A. Filter using a WHERE clause",
+      "B. Filter using a LIMIT keyword",
+      "C. Cast using a SELECT statement",
+      "D. Order using an ORDER BY Clause"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1067,
+    "question": "How can a Snowflake administrator determine which user has accessed a database object that contains sensitive information?",
+    "options": [
+      "A. Review the granted privileges to the database object.",
+      "B. Review the row access policy for the database object.",
+      "C. Query the ACCESS_HISTORY view in the ACCOUNT_USAGE schema.",
+      "D. Query the REPLICATION_USAGE_HISTORY view in the ORGANIZATION_USAGE schema."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1068,
+    "question": "How does conditional data masking work in Snowflake?",
+    "options": [
+      "A. It selectively masks plain text data.",
+      "B. It selectively masks multiple columns.",
+      "C. It masks all values in a given column.",
+      "D. It selectively masks a column value based on another column."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1069,
+    "question": "If a virtual warehouse runs for 61 seconds, shuts down, and then restarts and runs for 30 seconds, for how many seconds is it billed?",
+    "options": [
+      "A. 60",
+      "B. 91",
+      "C. 120",
+      "D. 121"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1070,
+    "question": "What function, combined with the copy command, should be used to unload data from a relational table into a JSON file?",
+    "options": [
+      "A. LATERAL",
+      "B. CAST",
+      "C. FLATTEN",
+      "D. OBJECT_CONSTRUCT"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1071,
+    "question": "What is the primary purpose of a directory table in Snowflake?",
+    "options": [
+      "A. To store actual data from external stages",
+      "B. To automatically expire file URLs for security",
+      "C. To manage user privileges and access control",
+      "D. To store file-level metadata about data files in a stage"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1072,
+    "question": "Which Snowflake table objects can be shared with other accounts? (Choose two.)",
+    "options": [
+      "A. Temporary tables",
+      "B. Permanent tables",
+      "C. Transient tables",
+      "D. External tables",
+      "E. User-Defined Table Functions (UDTFs)"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,D"
+  },
+  {
+    "id": 1073,
+    "question": "Which metadata table will store the storage utilization information even for dropped tables?",
+    "options": [
+      "A. DATABASE_STORAGE_USAGE_HISTORY",
+      "B. TABLE_STORAGE_METRICS",
+      "C. STORAGE_DAILY_HISTORY",
+      "D. STAGE_STORAGE_USAGE_HISTORY"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1074,
+    "question": "How is role hierarchy established in Snowflake?",
+    "options": [
+      "A. By assigning users to roles",
+      "B. By default when a role is created",
+      "C. By granting one role to another role",
+      "D. By transferring ownership of one role to another role"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1075,
+    "question": "What commands can be used to see what files are stored in a stage? (Choose two.)",
+    "options": [
+      "A. LIST",
+      "B. SELECT",
+      "C. LS",
+      "D. GET",
+      "E. DESCRIBE"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,C"
+  },
+  {
+    "id": 1076,
+    "question": "Which stages are created by default, with no need to use the CREATE STAGE command? (Choose two.)",
+    "options": [
+      "A. External stage",
+      "B. Internal stage",
+      "C. Named stage",
+      "D. Table stage",
+      "E. User stage"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1077,
+    "question": "While working with unstructured data, which file function generates a Snowflake-hosted file URL to a staged file using the stage name and relative file path as inputs?",
+    "options": [
+      "A. BUILD_STAGE_FILE_URL",
+      "B. GET_ABSOLUTE_PATH",
+      "C. BUILD_SCOPED_FILE_URL",
+      "D. GET_PRESIGNED_URL"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1078,
+    "question": "Who can create and manage reader accounts? (Choose two.)",
+    "options": [
+      "A. A user with ACCOUNTADMIN role",
+      "B. A user with SECURITYADMIN role",
+      "C. A user with SYSADMIN role",
+      "D. A user with ORGADMIN role",
+      "E. A user with CREATE ACCOUNT privilege"
+    ],
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,E"
+  },
+  {
+    "id": 1079,
+    "question": "Which command allows for continuous loading of data files as soon as they are available in a stage?",
+    "options": [
+      "A. COPY INTO [table]",
+      "B. PUT",
+      "C. CREATE PIPE",
+      "D. GET"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1080,
+    "question": "What is an advantage of using database roles instead of granting privileges on objects directly to a share in Snowflake?",
+    "options": [
+      "A. Easier management of cross-region data sharing",
+      "B. Greater flexibility in including objects from multiple databases",
+      "C. More control over object-level access for different user groups",
+      "D. Reduction in the number of shares required for different objects in the same database"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1081,
+    "question": "What is the order of precedence (highest to lowest) of network policies when applied at the account, user, and security integrations layers?",
+    "options": [
+      "A. Account, user, security integration",
+      "B. Account, security integration, user",
+      "C. User, security integration, account",
+      "D. User, account, security integration"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1082,
+    "question": "Which type of Snowflake virtual warehouse provides 16 times the memory for each node, and is recommended for larger workloads like Machine Learning (ML) training?",
+    "options": [
+      "A. A size 6XL warehouse",
+      "B. A standard warehouse",
+      "C. A multi-cluster warehouse",
+      "D. A Snowpark-optimized warehouse"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1083,
+    "question": "Which common query issues can be identified by the Query Profile? (Choose two.)",
+    "options": [
+      "A. Insufficient credit quota",
+      "B. Inefficient query pruning",
+      "C. Excessive query pruning",
+      "D. Exploding joins",
+      "E. Credit usage that exceeds a set threshold"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,D"
+  },
+  {
+    "id": 1084,
+    "question": "In Snowflake, what allows users to perform recursive queries?",
+    "options": [
+      "A. QUALIFY",
+      "B. LATERAL",
+      "C. PIVOT",
+      "D. CONNECT BY"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1085,
+    "question": "A user wants to create objects within a schema but wants to restrict other users’ ability to grant privileges on these objects. What configuration should be used to create the schema?",
+    "options": [
+      "A. Use a regular (non-managed) schema.",
+      "B. Use a managed access schema.",
+      "C. Use a transient schema.",
+      "D. Set the Default_DDL_Collation parameter."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1086,
+    "question": "What is the MOST cost-effective way to resolve memory spillage in a virtual warehouse?",
+    "options": [
+      "A. Enable automatic clustering.",
+      "B. Enable the query acceleration service.",
+      "C. Enable the search optimization service.",
+      "D. Convert to a Snowpark-optimized warehouse."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1087,
+    "question": "What objects in Snowflake are supported by Dynamic Data Masking? (Choose two.)",
+    "options": [
+      "A. Views",
+      "B. Materialized views",
+      "C. Tables",
+      "D. External tables",
+      "E. Future grants"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,C"
+  },
+  {
+    "id": 1088,
+    "question": "A user has created a dashboard in Snowflake and wants to share it with colleagues. How can the dashboard be shared?",
+    "options": [
+      "A. By creating a private Data Exchange",
+      "B. By using the share option within Snowsight",
+      "C. By using a Direct Share with another account",
+      "D. By creating a listing on Snowflake Marketplace"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1089,
+    "question": "When would Snowsight automatically detect if a target account is in a different region and enable cross-cloud auto-fulfillment?",
+    "options": [
+      "A. When using a paid listing on the Snowflake Marktetplace",
+      "B. When using a private listing on the Snowflake Marketplace",
+      "C. When using a personalized listing on the Snowflake Marketplace",
+      "D. When using a Direct Share with another account"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1090,
+    "question": "Which languages require that User-Defined Function (UDF) handlers be written inline? (Choose two.)",
+    "options": [
+      "A. Java",
+      "B. Javascript",
+      "C. Scala",
+      "D. Python",
+      "E. SQL"
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,E"
+  },
+  {
+    "id": 1091,
+    "question": "Which task privilege does a Snowflake role need in order to suspend or resume a task?",
+    "options": [
+      "A. USAGE",
+      "B. OPERATE",
+      "C. MONITOR",
+      "D. OWNERSHIP"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1092,
+    "question": "What is a directory table in Snowflake?",
+    "options": [
+      "A. A separate database object that is used to store file-level metadata.",
+      "B. An object layered on a stage that is used to store file-level metadata.",
+      "C. A database object with grantable privileges for unstructured data tasks.",
+      "D. A Snowflake table specifically designed for storing unstructured files."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1093,
+    "question": "What factors impact storage costs in Snowflake? (Choose two.)",
+    "options": [
+      "A. The account type",
+      "B. The storage file format",
+      "C. The cloud region used by the account",
+      "D. The type of data being stored",
+      "E. The cloud platform being used"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,C"
+  },
+  {
+    "id": 1094,
+    "question": "Which ACCOUNT_USAGE schema database role provides visibility into policy-related information?",
+    "options": [
+      "A. USAGE_VIEWER",
+      "B. GOVERNANCE_VIEWER",
+      "C. OBJECT_VIEWER",
+      "D. SECURITY_VIEWER"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1095,
+    "question": "How should clustering be used to optimize the performance of queries that run on a very large table?",
+    "options": [
+      "A. Manually re-cluster the table regularly.",
+      "B. Choose one high cardinality column as the clustering key.",
+      "C. Use the column that is most-frequently used in query select clauses as the clustering key.",
+      "D. Assess the average table depth to identify how clustering is impacting the query."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1096,
+    "question": "Which privilege must be granted by one role to another role, and cannot be revoked?",
+    "options": [
+      "A. MONITOR",
+      "B. OPERATE",
+      "C. OWNERSHIP",
+      "D. ALL"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1097,
+    "question": "How can performance be optimized for a query that returns a small amount of data from a very large base table?",
+    "options": [
+      "A. Use clustering keys",
+      "B. Create materialized views",
+      "C. Use the search optimization service",
+      "D. Use the query acceleration service"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1098,
+    "question": "A column named “Data” contains VARIANT data and stores values as follows: How will Snowflake extract the employee’s name from the column data?",
+    "options": [
+      "A. Data:employee.name",
+      "B. DATA:employee.name",
+      "C. data:Employee.name",
+      "D. data:employee.name"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1099,
+    "question": "Use of which Snowflake function is recommended when unloading data from a relational table into a JSON file?",
+    "options": [
+      "A. TO_JSON",
+      "B. TO_VARIANT",
+      "C. OBJECT_INSERT",
+      "D. OBJECT_CONSTRUCT"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1100,
+    "question": "Which command should be used to generate a single file when unloading data from a Snowflake table into a file?",
+    "options": [
+      "A. PARTITION BY [expr]",
+      "B. MAX_FILE_SIZE = 0",
+      "C. SINGLE = TRUE",
+      "D. OVERWRITE = TRUE"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1101,
+    "question": "Which function can be used to convert semi-structured data into rows and columns?",
+    "options": [
+      "A. TABLE",
+      "B. FLATTEN",
+      "C. PARSE_JSON",
+      "D. JSON_EXTRACT_PATH_TEXT"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1102,
+    "question": "What user setting can be configured to disable Multi-Factor Authentication (MFA) for a Snowflake user? (Choose two.)",
+    "options": [
+      "A. DISABLE_MFA",
+      "B. MINS_TO_BYPASS_MFA",
+      "C. PASSWORD",
+      "D. MINS_TO_UNLOCK",
+      "E. MUST_CHANGE_PASSWORD"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,B"
+  },
+  {
+    "id": 1103,
+    "question": "Which table type has a Fail-safe period of 7 days?",
+    "options": [
+      "A. Temporary table",
+      "B. Transient table",
+      "C. Permanent table",
+      "D. External table"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1104,
+    "question": "How does Snowflake enable OAuth?",
+    "options": [
+      "A. By creating an external integration",
+      "B. By configuring a security integration",
+      "C. By establishing IP allowed lists and IP blocked lists",
+      "D. By using SnowSQL to enable an external OAuth using the Snowflake protocol"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1105,
+    "question": "Which type of workload traditionally benefits from the use of the query acceleration service?",
+    "options": [
+      "A. Workloads with a predictable data volume for each query",
+      "B. Workloads that include on-demand data analyses",
+      "C. Queries with small scans and non-selective filters",
+      "D. Queries that do not have filters or aggregation"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1106,
+    "question": "Which Snowflake object is supported by both database replication and replication groups?",
+    "options": [
+      "A. Pipes",
+      "B. Users",
+      "C. Stages",
+      "D. Materialized views"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1107,
+    "question": "When unloading data, which combination of parameters should be used to differentiate between empty strings and NULL values? (Choose two.)",
+    "options": [
+      "A. ESCAPE_UNENCLOSED_FIELD",
+      "B. REPLACE_INVALID_CHARACTERS",
+      "C. FIELD_OPTIONALLY_ENCLOSED_BY",
+      "D. EMPTY_FIELD_AS_NULL",
+      "E. SKIP_BLANK_LINES"
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,D"
+  },
+  {
+    "id": 1108,
+    "question": "Which role must be used to create resource monitors?",
+    "options": [
+      "A. SECURITYADMIN",
+      "B. ACCOUNTADMIN",
+      "C. SYSADMIN",
+      "D. ORGADMIN"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1109,
+    "question": "What step does Snowflake recommend when loading data from a stage?",
+    "options": [
+      "A. Use PURGE when using the COPY INTO [table] command.",
+      "B. Use REMOVE when using the COPY INTO [table] command.",
+      "C. Use the LOAD HISTORY function to view the status of loaded files.",
+      "D. Use the COPY HISTORY function to update the status of loaded files."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1110,
+    "question": "How can a user MINIMIZE Continuous Data Protection costs when using large, high-churn, dimension tables?",
+    "options": [
+      "A. Create transient tables and periodically copy them to permanent tables.",
+      "B. Create temporary tables and periodically copy them to permanent tables.",
+      "C. Create regular tables with extended Time Travel and Fail-safe settings.",
+      "D. Create regular tables with default Time Travel and Fail-safe settings."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1111,
+    "question": "Which Snowsight feature can be used to perform data manipulations and transformations using a programming language?",
+    "options": [
+      "A. SnowSQL",
+      "B. Dashboards",
+      "C. Python worksheets",
+      "D. Provider Studio"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1112,
+    "question": "In Snowflake's data security framework, how does column-level security contribute to the protection of sensitive information? (Choose two.)",
+    "options": [
+      "A. Implementation of column-level security will optimize query performance.",
+      "B. Column-level security supports encryption of the entire database.",
+      "C. Column-level security ensures that only the table owner can access the data.",
+      "D. Column-level security limits access to specific columns within a table based on user privileges.",
+      "E. Column-level security allows the application of a masking policy to a column within a table or view."
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1113,
+    "question": "How does Snowflake utilize clustering information to improve query performance?",
+    "options": [
+      "A. It prunes unnecessary micro-partitions based on clustering metadata.",
+      "B. It compresses the data within micro-partitions for faster querying.",
+      "C. It automatically allocates additional resources to improve query execution.",
+      "D. It organizes clustering information to speed-up data retrieval from storage."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1114,
+    "question": "How can staged files be removed during data loading once the files have loaded successfully?",
+    "options": [
+      "A. Use the DROP command.",
+      "B. Use the PURGE copy option.",
+      "C. Use the FORCE = TRUE parameter.",
+      "D. Use the LOAD_UNCERTAIN_FILES copy option."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1115,
+    "question": "What objects can be cloned within Snowflake? (Choose two.)",
+    "options": [
+      "A. Schemas",
+      "B. Users",
+      "C. External tables",
+      "D. Internal named stages",
+      "E. External named stages"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,D"
+  },
+  {
+    "id": 1116,
+    "question": "What can be used to process unstructured data?",
+    "options": [
+      "A. External tables",
+      "B. The COPY INTO [table] command",
+      "C. External functions",
+      "D. Snowpipe"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1117,
+    "question": "Which type of workload is recommended for Snowpark-optimized virtual warehouses?",
+    "options": [
+      "A. Workloads with ad hoc analytics",
+      "B. Workloads that have large memory requirements",
+      "C. Workloads with unpredictable data volumes for each query",
+      "D. Workloads that are queried with small table scans and selective filters"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1119,
+    "question": "A query containing a WHERE clause is running longer than expected. The Query Profile shows that all micro-partitions being scanned. How should this query be optimized?",
+    "options": [
+      "A. Create a view on the table.",
+      "B. Add a clustering key to the table.",
+      "C. Add a LIMIT clause to the query.",
+      "D. Add a Dynamic Data Masking policy to the table."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1120,
+    "question": "Which access control entity in Snowflake can be created as part of a hierarchy within an account?",
+    "options": [
+      "A. Securable object",
+      "B. Role",
+      "C. Privilege",
+      "D. User"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1122,
+    "question": "What is the MINIMUM Snowflake edition that must be used in order to see the ACCESS_HISTORY view?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1123,
+    "question": "Which role is responsible for managing the billing and credit data within Snowflake?",
+    "options": [
+      "A. ORGADMIN",
+      "B. ACCOUNTADMIN",
+      "C. SYSADMIN",
+      "D. SECURITYADMIN"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1124,
+    "question": "What can be used to identify the database, schema, stage, and file path to a set of files, and to allow a role that has sufficient privileges on the stage to access the files?",
+    "options": [
+      "A. A scoped URL",
+      "B. A file URL",
+      "C. A pre-signed URL",
+      "D. A directory table"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1125,
+    "question": "Which command is used to remove files from either external cloud storage or an internal stage?",
+    "options": [
+      "A. DELETE",
+      "B. REMOVE",
+      "C. TRUNCATE",
+      "D. DROP"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1126,
+    "question": "How does Snowflake recommend defining a clustering key on a high-cardinality column that includes a 15 digit ID numbered column, ID_NUMBER?",
+    "options": [
+      "A. TRUNC(ID_NUMBER, -6)",
+      "B. TRUNC(ID_NUMBER, 5)",
+      "C. ID_NUMBER*100",
+      "D. TO_CHAR(ID_NUMBER)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1127,
+    "question": "While unloading data into a stage, how can the user ensure that the output will be a single file?",
+    "options": [
+      "A. Use the COPY option FILES=SINGL",
+      "B. Use the COPY option SINGLE=TRU",
+      "C. Use the GET option SINGLE=TRU",
+      "D. Use the GET option FILES=SINGLE."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1128,
+    "question": "Which query types will have significant performance improvement when run using the search optimization service? (Choose two.)",
+    "options": [
+      "A. Range searches",
+      "B. Equality searches",
+      "C. Substring searches",
+      "D. Queries with IN predicates",
+      "E. Queries with aggregation"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,D"
+  },
+  {
+    "id": 1129,
+    "question": "Which Query Profile operator is considered a DML operator?",
+    "options": [
+      "A. ExternalScan",
+      "B. Flatten",
+      "C. Merge",
+      "D. Sort"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1130,
+    "question": "Masking policies are created at what level in Snowflake?",
+    "options": [
+      "A. Table",
+      "B. Column",
+      "C. Schema",
+      "D. Database"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1132,
+    "question": "What are type predicates used for?",
+    "options": [
+      "A. Extracting data from a VARIANT column",
+      "B. Casting a value in a VARIANT column to a particular data type",
+      "C. Determining if a value in a VARIANT column is a particular data type",
+      "D. Manipulating objects and arrays in a VARIANT column"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1133,
+    "question": "Which table function is used to perform additional processing on the results of a previously-run query?",
+    "options": [
+      "A. QUERY_HISTORY",
+      "B. RESULT_SCAN",
+      "C. DESCRIBE_RESULTS",
+      "D. QUERY_HISTORY_BY_SESSION"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1134,
+    "question": "Which actions can be performed using a resource monitor in Snowflake? (Choose two.)",
+    "options": [
+      "A. Monitor the performance of individual queries in real-time.",
+      "B. Automatically allocate more storage space to a virtual warehouse.",
+      "C. Modify the queries being executed within a virtual warehouse.",
+      "D. Suspend a virtual warehouse when its credit usage reaches a defined limit.",
+      "E. Trigger a notification to account administrators when credit usage reaches a specified threshold."
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1135,
+    "question": "Which Snowflake native tool can be used to diagnose and troubleshoot network connections?",
+    "options": [
+      "A. SnowSQL",
+      "B. Snowflake Python connector",
+      "C. Snowsight",
+      "D. SnowCD"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1136,
+    "question": "Why would a Snowflake user load JSON data into a VARIANT column instead of a string column?",
+    "options": [
+      "A. A VARIANT column is more secure than a string column.",
+      "B. A VARIANT column compresses data and a string column does not.",
+      "C. A VARIANT column can be used to create a data hierarchy and a string column cannot.",
+      "D. A VARIANT column will have a better query performance than a string column."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1138,
+    "question": "Which security models are used in Snowflake to manage access control? (Choose two.)",
+    "options": [
+      "A. Discretionary Access Control (DAC)",
+      "B. Identity Access Management (IAM)",
+      "C. Mandatory Access Control (MAC)",
+      "D. Role-Based Access Control (RBAC)",
+      "E. Security Assertion Markup Language (SAML)"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,D"
+  },
+  {
+    "id": 1139,
+    "question": "Which Snowflake governance feature allows users to assign metadata labels to improve data governance and database access control?",
+    "options": [
+      "A. Secure functions",
+      "B. Secure views",
+      "C. Object tagging",
+      "D. Row-level security"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1140,
+    "question": "What is the MINIMUM Snowflake edition that supports database replication?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1141,
+    "question": "Which Snowflake function and command combination should be used to convert rows in a relational table to a single VARIANT column, and unload the rows into a file in JSON format? (Choose two.)",
+    "options": [
+      "A. PUT",
+      "B. GET",
+      "C. COPY",
+      "D. EXPORT",
+      "E. OBJECT_CONSTRUCT"
+    ],
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,E"
+  },
+  {
+    "id": 1143,
+    "question": "Which privilege grants the ability to set a column-level security masking policy on a table or view column?",
+    "options": [
+      "A. APPLY",
+      "B. CREATE",
+      "C. SET",
+      "D. MODIFY"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1144,
+    "question": "When sharing data in Snowflake, what privileges does a Provider need to grant along with a share? (Choose two.)",
+    "options": [
+      "A. USAGE on the specific tables in the database.",
+      "B. MODIFY on the specific tables in the database.",
+      "C. SELECT on the specific tables in the database.",
+      "D. USAGE on the database and the schema containing the tables to share.",
+      "E. OPERATE on the database and the schema containing the tables to share."
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,D"
+  },
+  {
+    "id": 1146,
+    "question": "Which data type can be used for floating-point numbers without losing precision?",
+    "options": [
+      "A. BINARY",
+      "B. VARIANT",
+      "C. INTEGER",
+      "D. DOUBLE"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1147,
+    "question": "Which data sharing option allows a Snowflake user to set up and manage a group of accounts and offer a share to that group?",
+    "options": [
+      "A. Free listing",
+      "B. Paid listing",
+      "C. Direct share",
+      "D. Data Exchange"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1149,
+    "question": "What are the possible values within a METADATA$ACTION column in a Snowflake stream? (Choose two.)",
+    "options": [
+      "A. INSERT",
+      "B. UPDATE",
+      "C. DELETE",
+      "D. TRUNCATE",
+      "E. UPSERT"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AC"
+  },
+  {
+    "id": 1150,
+    "question": "What is the MINIMUM Snowflake edition that offers data protection for extremely sensitive data, such as Protected Health Information (PHI)?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1151,
+    "question": "What takes the highest precedence in Snowflake file format options, when specified in multiple locations during data loading?",
+    "options": [
+      "A. The stage definition",
+      "B. The table definition",
+      "C. The use of a COPY INTO [table] statement",
+      "D. The use of a COPY INTO [location] statement"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1152,
+    "question": "Which service or tool is a Command Line Interface (CLI) client used for connecting to Snowflake to execute SQL queries?",
+    "options": [
+      "A. Snowsight",
+      "B. SnowCD",
+      "C. Snowpark",
+      "D. SnowSQL"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1153,
+    "question": "What Snowflake objects can contain custom application logic written in JavaScript? (Choose two.)",
+    "options": [
+      "A. Stored procedures",
+      "B. Stages",
+      "C. Tasks",
+      "D. Views",
+      "E. User-Defined Functions (UDFs)"
+    ],
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AE"
+  },
+  {
+    "id": 1154,
+    "question": "What is the MINIMUM Snowflake edition required to use the column-level security feature?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1155,
+    "question": "Which command should be used to assign a key to a Snowflake user who needs to connect using key pair authentication?",
+    "options": [
+      "A. ALTER USER jsmith SET RSA_P8_KEY='MIIBIjANBgkqh...';",
+      "B. ALTER USER jsmith SET ENCRYPTED_KEY='MIIBIjANBgkqh...';",
+      "C. ALTER USER jsmith SET RSA_PRIVATE_KEY='MIIBIjANBgkqh...';",
+      "D. ALTER USER jsmith SET RSA_PUBLIC_KEY='MIIBIjANBgkqh...';"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1157,
+    "question": "What optional properties can a Snowflake user set when creating a virtual warehouse? (Choose two.)",
+    "options": [
+      "A. Auto-suspend",
+      "B. Cache size",
+      "C. Default role",
+      "D. Resource monitor",
+      "E. Storage size"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AD"
+  },
+  {
+    "id": 1158,
+    "question": "What is the purpose of the use of the VALIDATE command?",
+    "options": [
+      "A. To view any queries that encountered an error",
+      "B. To verify that a SELECT query will run without error",
+      "C. To prevent a PUT statement from running if an error occurs",
+      "D. To see all errors from a previously run COPY INTO [table] statement"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1159,
+    "question": "Which function is used to unload a relational table into a JSON file?",
+    "options": [
+      "A. PARSE_JSON",
+      "B. JSON_EXTRACT_PATH_TEXT",
+      "C. OBJECT_CONSTRUCT",
+      "D. TO_JSON"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1161,
+    "question": "Which command is used to unload data from a Snowflake table into a Snowflake stage?",
+    "options": [
+      "A. GET",
+      "B. CREATE STAGE",
+      "C. COPY INTO [location]",
+      "D. PUT"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1162,
+    "question": "What should an account administrator do to help a user log into Snowflake, if the user cannot authenticate using Multi-Factor Authentication (MFA)?",
+    "options": [
+      "A. Set DISABLE_MFA to TRUE for the user.",
+      "B. Set MINS_TO_BYPASS_MFA equal to 0 for the user.",
+      "C. Set ALLOW_ID_TOKEN to FALSE for the user.",
+      "D. Set ALLOW_CLIENT_MFA_CACHING to FALSE for the user."
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1163,
+    "question": "Which command can be executed from a reader account?",
+    "options": [
+      "A. INSERT",
+      "B. CREATE SHARE",
+      "C. SHOW PROCEDURES",
+      "D. COPY INTO [location]"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1164,
+    "question": "Which command line parameter value can be pre-specified as an environment variable in SnowSQL?",
+    "options": [
+      "A. HOST",
+      "B. VARIABLE",
+      "C. OPTION",
+      "D. MFA-PASSCODE"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1165,
+    "question": "Which command is used to determine the file name of each row of data from a staged file?",
+    "options": [
+      "A. SHOW FILE FORMATS",
+      "B. SELECT METADATA$FILE_CONTENT_KEY",
+      "C. SELECT METADATA$FILE_ROW_NUMBER",
+      "D. SELECT METADATA$FILENAME"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1166,
+    "question": "Which Snowflake feature improves the performance of point lookup queries?",
+    "options": [
+      "A. Materialized views",
+      "B. Automatic clustering",
+      "C. Query acceleration service",
+      "D. Search optimization service"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1167,
+    "question": "What is the impact of selecting one Snowflake edition over another? (Choose two.)",
+    "options": [
+      "A. The edition will impact the unit costs for storage.",
+      "B. The edition will impact which regions can be accessed by the accounts.",
+      "C. The edition will determine the unit costs for the compute credits.",
+      "D. The edition will impact the total allowed storage space.",
+      "E. The edition will set a limit on the number of compute credits that can be consumed."
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AC"
+  },
+  {
+    "id": 1170,
+    "question": "Which command should be used to drop files from an internal or external stage?",
+    "options": [
+      "A. DELETE",
+      "B. DROP",
+      "C. REMOVE",
+      "D. TRUNCATE"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1172,
+    "question": "What action should be taken if a large number of concurrent queries are queued in a virtual warehouse?",
+    "options": [
+      "A. Scale-up by resizing the warehouse.",
+      "B. Scale-out with a multi-cluster warehouse.",
+      "C. Disable auto-suspend on the warehouse.",
+      "D. Enable auto-resume on the warehouse."
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1173,
+    "question": "Which feature is supported in column-level security in Snowflake?",
+    "options": [
+      "A. Object tagging",
+      "B. Data classification",
+      "C. External tokenization",
+      "D. Tag-based masking policies"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1174,
+    "question": "A network policy applied at the user level takes precedence over a network policy applied to what Snowflake object?",
+    "options": [
+      "A. A role",
+      "B. An account",
+      "C. A database",
+      "D. An organization"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1175,
+    "question": "Which Snowflake storage object can be used to store data beyond a single session and will not incur Fail-safe costs?",
+    "options": [
+      "A. Permanent table",
+      "B. External table",
+      "C. Temporary table",
+      "D. Transient table"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1179,
+    "question": "Using which object-level parameters will help limit query processing and concurrency slowdowns? (Choose two.)",
+    "options": [
+      "A. MULTI_STATEMENT_COUNT",
+      "B. ENABLE_QUERY_ACCELERATION",
+      "C. STATEMENT_TIMEOUT_IN_SECONDS",
+      "D. STATEMENT_QUEUED_TIMEOUT_IN_SECONDS",
+      "E. QUERY_ACCELERATION_MAX_SCALE_FACTOR"
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "BE"
+  },
+  {
+    "id": 1182,
+    "question": "What triggers the automated maintenance of a table's clustering key after it has been defined?",
+    "options": [
+      "A. A scheduled task established by the ORGADMIN.",
+      "B. A time-based schedule set by the user.",
+      "C. A Snowflake determination based on the table size.",
+      "D. A Snowflake determination that the table will benefit from maintenance."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1186,
+    "question": "How does Snowflake optimize queries on tables by leveraging the sorting and storage of data within micro-partitions?",
+    "options": [
+      "A. The data is pruned by column to eliminate unnecessary micro-partitions, then the rows within the remaining micro-partitions are filtered.",
+      "B. The data is pruned by micro-partitions based on column values, then rows within the remaining micro-partitions are filtered.",
+      "C. Any micro-partitions that are not needed for the query are pruned, then the data within the remaining micro-partitions is pruned by column.",
+      "D. The data within micro-partitions is sorted by rows, then the columns are filtered based on the query conditions."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1188,
+    "question": "What role should be used when creating a new user?",
+    "options": [
+      "A. ORGADMIN",
+      "B. SECURITYADMIN",
+      "C. USERADMIN",
+      "D. SYSADMIN"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1189,
+    "question": "Which ACCOUNT_USAGE view will identify long-running queries?",
+    "options": [
+      "A. DATA_TRANSFER_HISTORY",
+      "B. TASK_HISTORY",
+      "C. QUERY_HISTORY",
+      "D. METERING_DAILY_HISTORY"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1190,
+    "question": "When sharing data among multiple Snowflake accounts, what charges are incurred by a data consumer when viewing shared data using their own account?",
+    "options": [
+      "A. Cloud services charges",
+      "B. Compute charges",
+      "C. Data storage charges",
+      "D. Data egress charges"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1191,
+    "question": "What is the MINIMUM Snowflake edition required to use the query acceleration service?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1192,
+    "question": "Which objects can be cloned in Snowflake? (Choose two.)",
+    "options": [
+      "A. Virtual warehouses",
+      "B. Internal named stages",
+      "C. External named stages",
+      "D. Dynamic tables",
+      "E. External tables"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "BD"
+  },
+  {
+    "id": 1193,
+    "question": "What happens to foreign key constraints when a table is cloned to another database?",
+    "options": [
+      "A. All referenced tables will be cloned.",
+      "B. The cloned table will reference the primary key in the source table.",
+      "C. The cloned table will lose all references to the primary key.",
+      "D. The cloned table will lose all references to the foreign and primary keys"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1194,
+    "question": "What step must be taken to ensure that a user can only access Snowsight from a specific location, or when working from home?",
+    "options": [
+      "A. Use a company Virtual Private Network (VPN) connection.",
+      "B. Use Multi-Factor Authentication (MFA).",
+      "C. Use Single Sign-On (SSO).",
+      "D. Add the user's IP address to the network policy allowed list."
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1195,
+    "question": "What actions will trigger a data pipe to load? (Choose two.)",
+    "options": [
+      "A. Use of an INSERT statement",
+      "B. Use of a COPY INTO [table] statement",
+      "C. Use of the insertFiles REST endpoint",
+      "D. Use of the insertReport REST endpoint",
+      "E. Set the pipe parameter to auto-ingest"
+    ],
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "CE"
+  },
+  {
+    "id": 1196,
+    "question": "What does a Query Profile metric that shows excessive spillage indicate?",
+    "options": [
+      "A. Poor query optimization",
+      "B. Expired temporary tables",
+      "C. Improper virtual warehouse sizing",
+      "D. Improper Common Table Expressions (CTEs)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1197,
+    "question": "A query is using more credits than expected. The Query Profile shows that a majority of the query execution is spent on remote disk I/O. How can this be prevented in the future?",
+    "options": [
+      "A. Convert the virtual warehouse to Maximized mode.",
+      "B. Increase the size of the virtual warehouse.",
+      "C. Increase the auto suspend time in the virtual warehouse.",
+      "D. Increase the number of clusters in the virtual warehouse."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1198,
+    "question": "In a SPLIT_PART function, what will the returned value be if the partNumber is out of range?",
+    "options": [
+      "A. −1",
+      "B. An empty string",
+      "C. The full string",
+      "D. An error"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1199,
+    "question": "From which locations can data files be downloaded using the GET command? (Choose two.)",
+    "options": [
+      "A. External stage",
+      "B. Table stage",
+      "C. User stage",
+      "D. Directory table",
+      "E. Permanent table"
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "BC"
+  },
+  {
+    "id": 1200,
+    "question": "What Snowflake features are recommended to restrict unauthorized users from accessing Personal Identifiable Information (PI)? (Choose two.)",
+    "options": [
+      "A. Dynamic Data Masking",
+      "B. Transient tables",
+      "C. Secure views",
+      "D. Multi-Factor Authentication (MFA)",
+      "E. Data encryption"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AC"
+  },
+  {
+    "id": 1201,
+    "question": "Which Snowflake keywords help retrieve data without the need to completely scan a table? (Choose two.)",
+    "options": [
+      "A. TOP [n]",
+      "B. LIMIT",
+      "C. FETCH",
+      "D. SAMPLE",
+      "E. TABLESAMPLE"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1203,
+    "question": "A complex query has been running in Snowsight for more than one hour. At the same time, several other queries from other worksheets ran successfully. What is FASTEST way to cancel the long-running query?",
+    "options": [
+      "A. Immediately suspend the virtual warehouse that the query is running on.",
+      "B. Return to the worksheet and abort the query.",
+      "C. Set the auto_suspend virtual warehouse property to 0.",
+      "D. Find the query in the query activity view and cancel the query."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1204,
+    "question": "How can a Snowflake user automate virtual warehouse operations for optimal credit consumption? (Choose two.)",
+    "options": [
+      "A. Auto-resume when a query is in a queue.",
+      "B. Auto-resume after a set time period.",
+      "C. Auto-suspend while the query is being written.",
+      "D. Auto-suspend after a set time period.",
+      "E. Auto-suspend after a specified period of inactivity."
+    ],
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,E"
+  },
+  {
+    "id": 1205,
+    "question": "Which data protection feature should only be used when all other data recovery options have been attempted?",
+    "options": [
+      "A. Time Travel",
+      "B. Cloning",
+      "C. Replication",
+      "D. Fail-safe"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1206,
+    "question": "A single cluster virtual warehouse has no free resources. What will happen to new queries that are run against this warehouse?",
+    "options": [
+      "A. The queries will be assigned to another virtual warehouse.",
+      "B. The queries will be skipped.",
+      "C. The queries will be placed in a queue.",
+      "D. The warehouse will automatically resize and execute the queries."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1207,
+    "question": "How does the search optimization service improve query performance?",
+    "options": [
+      "A. By clustering the tables",
+      "B. By creating a persistent data structure",
+      "C. By using caching",
+      "D. By optimizing the use of micro-partitions"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1208,
+    "question": "Use of what parameter will allow files to be loaded even if the file metadata has expired?",
+    "options": [
+      "A. MATCH_BY_COLUMN_NAME = CASE_INSENSITIVE",
+      "B. ENFORCE_LENGTH = TRUE",
+      "C. PURGE = TRUE",
+      "D. LOAD_UNCERTAIN_FILES = TRUE"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1209,
+    "question": "How can a Data Exchange Administrator provide a user with account access to a Data Exchange?",
+    "options": [
+      "A. Grant the user the USERADMIN role.",
+      "B. Add the user to the Data Exchange.",
+      "C. Enable the IMPORT SHARE privilege and grant this privilege to the user.",
+      "D. Create a new database for the Data Exchange and provide access to the user."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1210,
+    "question": "Which features can be used with the Snowflake Standard edition? (Choose two.)",
+    "options": [
+      "A. Materialized views",
+      "B. External functions",
+      "C. Multi-cluster virtual warehouses",
+      "D. Fail-safe",
+      "E. Row-level security"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,D"
+  },
+  {
+    "id": 1212,
+    "question": "What are valid values for the FIELD_OPTIONALLY_ENCLOSED_BY option in the COPY INTO [location] command used during data unloading? (Choose two.)",
+    "options": [
+      "A. Single quote character (')",
+      "B. NULL",
+      "C. 'NULL'",
+      "D. NONE",
+      "E. 'NONE'"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AD"
+  },
+  {
+    "id": 1213,
+    "question": "What identifiers are supported when creating a Snowflake account hostname? (Choose two.)",
+    "options": [
+      "A. Cloud region",
+      "B. Snowflake domain",
+      "C. Account name",
+      "D. Account locator",
+      "E. Account cloud platform"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AD"
+  },
+  {
+    "id": 1214,
+    "question": "Which virtual warehouse auto-suspend configurations will result in a warehouse that runs continually, 24 hours a day, 7 days a week? (Choose two.)",
+    "options": [
+      "A. −1",
+      "B. 0",
+      "C. 86400",
+      "D. 172800",
+      "E. NULL"
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,E"
+  },
+  {
+    "id": 1215,
+    "question": "What kind of value does a User-Defined Function (UDF) return? (Choose two.)",
+    "options": [
+      "A. Dictionary",
+      "B. List",
+      "C. Object",
+      "D. Scalar",
+      "E. Tabular"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "DE"
+  },
+  {
+    "id": 1217,
+    "question": "Which database objects can be shared with Secure Data Sharing? (Choose two.)",
+    "options": [
+      "A. Views",
+      "B. Materialized views",
+      "C. External stages",
+      "D. External tables",
+      "E. Dynamic tables"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1218,
+    "question": "When a transient table in Snowflake is dropped, what happens to the table?",
+    "options": [
+      "A. The table is no longer available for use.",
+      "B. The table can be undropped using Fail-safe.",
+      "C. The table can be recovered for 1 day only and after that it is no longer available.",
+      "D. The table can be recovered only with the assistance of Snowflake Support."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1219,
+    "question": "A data provider needs to securely collaborate with data consumers who do not reside in the same region. What Snowflake sharing mechanism should be used?",
+    "options": [
+      "A. Direct share",
+      "B. Data Exchange",
+      "C. Data replication",
+      "D. Listing"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1220,
+    "question": "A user needs to know the maximum value of a date field in a table, and runs the following query: select max(o_orderdate) from ORDERS; Which part of Snowflake architecture will this query use?",
+    "options": [
+      "A. Database Storage",
+      "B. Query Processing",
+      "C. Cloud Services",
+      "D. Compute"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1222,
+    "question": "When cloning a schema, which Snowflake object will not be included in the clone?",
+    "options": [
+      "A. An external stage",
+      "B. A named internal stage",
+      "C. A task",
+      "D. A User-Defined Function (UDF)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1223,
+    "question": "Which command will change the name of shared database role r1 to r4?",
+    "options": [
+      "A. ALTER ROLE d1.r1 RENAME TO d1.r4;",
+      "B. ALTER ROLE d1.r1 RENAME TO d2.r4;",
+      "C. ALTER DATABASE ROLE d1.r1 RENAME TO d2.r4;",
+      "D. ALTER DATABASE ROLE d1.r1 RENAME TO d1.r4;"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1224,
+    "question": "What does the Remote Disk I/O statistic in the Query Profile indicate?",
+    "options": [
+      "A. Time spent reading from the result cache.",
+      "B. Time spent reading from the virtual warehouse cache.",
+      "C. Time when the query processing was blocked by remote disk access.",
+      "D. The level of network activity between the Cloud Services layer and the virtual warehouse."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1226,
+    "question": "Which role has the privileges to describe a share?",
+    "options": [
+      "A. ORGADMIN",
+      "B. SECURITYADMIN",
+      "C. SYSADMIN",
+      "D. ACCOUNTADMIN"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1227,
+    "question": "This command is executed: CREATE TABLE new_table CLONE existing_table COPY GRANT; What will happen to the privileges of any cloned objects?",
+    "options": [
+      "A. The clone will only inherit SELECT privileges from the source object.",
+      "B. The clone will inherit all privileges, including OWNERSHIP, from the source object.",
+      "C. The clone will inherit all privileges except OWNERSHIP from the source object.",
+      "D. The clone will not inherit any privileges from the source object."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1229,
+    "question": "What is the default authenticator while using the JDBC driver connection in Snowflake?",
+    "options": [
+      "A. externalbrowser",
+      "B. snowlake",
+      "C. username_password_mfa",
+      "D. snowflake_jwt"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1230,
+    "question": "When will Snowflake charge credits for the use of the Cloud Services layer?",
+    "options": [
+      "A. Credits will be charged whenever the Cloud Services layer is used.",
+      "B. Credits will be charged only when running a Snowflake-provisioned compute warehouse COMPUTE_WH.",
+      "C. Credits will be charged when the daily consumption of cloud services resources exceeds 10% of the daily warehouse usage.",
+      "D. Credits will be charged only when a virtual warehouse consumes serverless compute services."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1232,
+    "question": "How can the performance of queries run on external tables be optimized?",
+    "options": [
+      "A. Cluster the tables",
+      "B. Create materialized views on the tables",
+      "C. Use the metadata cache",
+      "D. Enable the search optimization service"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1233,
+    "question": "What are the recommended alternative data types in Snowflake for unsupported large object data types such as BLOB and CLOB? (Choose two.)",
+    "options": [
+      "A. VARIANT",
+      "B. ARRAY",
+      "C. BINARY",
+      "D. OBJECT",
+      "E. VARCHAR"
+    ],
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,E"
+  },
+  {
+    "id": 1234,
+    "question": "A network policy set at which level will override all other network policies?",
+    "options": [
+      "A. Account",
+      "B. User",
+      "C. Security integration",
+      "D. Database"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1235,
+    "question": "A company needs to share sales data with multiple marketing agency partners. Which Snowflake data share mechanism is recommended for this use case?",
+    "options": [
+      "A. A shared Amazon S3 bucket",
+      "B. Direct share",
+      "C. A reader account",
+      "D. Data Exchange"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1236,
+    "question": "Which role can create and manage Snowflake accounts?",
+    "options": [
+      "A. SYSADMIN",
+      "B. ACCOUNTADMIN",
+      "C. ORGADMIN",
+      "D. SECURITYADMIN"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1238,
+    "question": "A table named car_sales contains a single VARIANT column named src. Below is the output of the query SELECT * FROM car_sales; Which queries will return the element \"phone number\" from the data? (Choose two.)",
+    "options": [
+      "A. SELECT src:customer.’phone number’ FROM car_sales;",
+      "B. SELECT SRC:customer.\"phone number\" FROM car_sales;",
+      "C. SELECT src:customer.\"phone number\" FROM car_sales;",
+      "D. SELECT SRC:customer.phone number FROM car_sales;",
+      "E. SELECT SRC:CUSTOMER.\"phone number\" FROM car_sales;"
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,C"
+  },
+  {
+    "id": 1239,
+    "question": "Which strings will be converted to TRUE using the TO_BOOLEAN() or CAST() functions when unloading data? (Choose two.)",
+    "options": [
+      "A. 0",
+      "B. n",
+      "C. no",
+      "D. on",
+      "E. yes"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "DE"
+  },
+  {
+    "id": 1240,
+    "question": "Which authentication method requires access to a secure file that is only stored on the user's local device?",
+    "options": [
+      "A. Password authentication",
+      "B. Key-pair authentication",
+      "C. Multi-Factor Authentication (MFA)",
+      "D. Federated authentication"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1242,
+    "question": "If a source table is updated while cloning is in progress, what data will be included in the cloned table?",
+    "options": [
+      "A. All data from the timestamp when the user runs the query.",
+      "B. All data from the timestamp when the user session was created.",
+      "C. All data from the timestamp when the clone statement was initiated.",
+      "D. All data from the timestamp when the clone statement was completed."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1243,
+    "question": "The CUSTOMER table in the T1 database is accidentally dropped. Which privileges are required to restore this table? (Choose two.)",
+    "options": [
+      "A. SELECT privilege on the CUSTOMER table",
+      "B. OWNERSHIP privilege on the CUSTOMER table",
+      "C. All privileges on the CUSTOMER table",
+      "D. All privileges on the T1 database",
+      "E. CREATE TABLE privilege on the T1 database"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1244,
+    "question": "Which ACCOUNT_USAGE view can be used to identify the masking policy assigned to an object?",
+    "options": [
+      "A. ACCESS_HISTORY",
+      "B. OBJECT_DEPENDENCIES",
+      "C. POLICY_REFERENCES",
+      "D. TAG_REFERENCES"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1245,
+    "question": "A stream object will advance its offset when it is used in which statement?",
+    "options": [
+      "A. SELECT",
+      "B. INSERT",
+      "C. CREATE",
+      "D. COPY INTO [location]"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1247,
+    "question": "What does an integration between Snowflake and Microsoft Private Link or AWS PrivateLink support?",
+    "options": [
+      "A. The isolation of data within a Snowflake account.",
+      "B. The use of Secure Data Sharing among Snowflake accounts.",
+      "C. A Virtual Private Network (VPN) between a user and Snowflake.",
+      "D. A secure, direct connection to Snowflake that does not use the internet."
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1248,
+    "question": "Which type of URL gives permanent access to files in cloud storage?",
+    "options": [
+      "A. Pre-signed URL",
+      "B. Account URL",
+      "C. Scoped URL",
+      "D. File URL"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1249,
+    "question": "Which Snowflake data governance feature supports resource usage monitoring?",
+    "options": [
+      "A. Data classification",
+      "B. Column lineage",
+      "C. Access history",
+      "D. Object tagging"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1251,
+    "question": "Which functions can be used to identify the data type stored in a VARIANT column? (Choose two.)",
+    "options": [
+      "A. IS_NULL_VALUE",
+      "B. IS_DATE_VALUE",
+      "C. IS_GEOGRAPHY",
+      "D. IS_XML",
+      "E. IS_JSON"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "BD"
+  },
+  {
+    "id": 1252,
+    "question": "What is the MINIMUM Snowflake edition that supports data sharing?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1254,
+    "question": "How can data be shared between two users who have different Snowflake accounts?",
+    "options": [
+      "A. Create a share with the same name as the original database.",
+      "B. Create a share and ensure the proper role is assigned to the share.",
+      "C. Ensure both users’ accounts are using the same cloud provider and region.",
+      "D. Use the PUT command to create a shared account."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1255,
+    "question": "Which view will show the MOST recent information about table-level storage utilization?",
+    "options": [
+      "A. The TABLE_STORAGE_METRICS view in a Snowflake data share",
+      "B. The TABLE_STORAGE_METRICS view in the ACCOUNT_USAGE schema",
+      "C. The TABLE_STORAGE_METRICS view in the INFORMATION_SCHEMA",
+      "D. The STORAGE_USAGE_HISTORY view in the INFORMATION_SCHEMA"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1256,
+    "question": "A user executed a SELECT query in Snowsight which returned a 1 GB result set. The user then downloads the files. What will occur?",
+    "options": [
+      "A. The result set will be successfully downloaded from Snowsight.",
+      "B. The result set will be automatically compressed and the data will be downloaded as individual files.",
+      "C. The download will fail because the result set needs to be broken up into files no greater than 50 MB before downloading.",
+      "D. The download will result in an error because the filters of the SELECT query need to be changed so that Snowsight returns a smaller result\nset."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1257,
+    "question": "Which command can be used to unload data into an external named stage in Snowflake?",
+    "options": [
+      "A. PUT",
+      "B. CREATE [object]",
+      "C. COPY INTO [table]",
+      "D. COPY INTO [location]"
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,D"
+  },
+  {
+    "id": 1258,
+    "question": "Which file format option should be used when unloading data into a stage to create a CSV or a JSON file?",
+    "options": [
+      "A. PARSE_HEADER",
+      "B. TRIM_SPACE",
+      "C. FILE_EXTENSION",
+      "D. SKIP_HEADER"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1259,
+    "question": "When creating a virtual warehouse, what setting should be used to avoid both over-provisioning resources and auto-scaling when there is increased concurrency?",
+    "options": [
+      "A. WAREHOUSE_SIZE = LARGE",
+      "B. WAREHOUSE_TYPE = SNOWPARK-OPTIMIZED",
+      "C. MAX_CLUSTER_COUNT =10",
+      "D. ENABLE_QUERY_ACCELERATION = TRUE"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1260,
+    "question": "What is the MINIMUM Snowflake edition required to add masking policies to selectively mask plain-text data in a table or in view columns at query time?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1261,
+    "question": "Which command can be used to determine if data from a file has been previously loaded?",
+    "options": [
+      "A. COPY_HISTORY",
+      "B. DATA_TRANSFER_HISTORY",
+      "C. WAREHOUSE_LOAD_HISTORY",
+      "D. STAGE_STORAGE_USAGE_HISTORY"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1262,
+    "question": "What does Snowflake recommend when configuring the auto-suspend parameter for a virtual warehouse?",
+    "options": [
+      "A. Set auto-suspend to the maximum possible duration for optimal resource utilization.",
+      "B. Enable auto-suspend to a high value to maximize warehouse availability.",
+      "C. Enable auto-suspend to a low value to minimize credit consumption during inactivity.",
+      "D. Disable auto-suspend to ensure continuous availability of the warehouse."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1263,
+    "question": "Which URL identifies the database, schema, stage, and file path to a set of files for accessing the unstructured data files in Snowflake?",
+    "options": [
+      "A. Scoped URL",
+      "B. File URL",
+      "C. Pre-signed URL",
+      "D. HTTPS URL"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1265,
+    "question": "Which URL type should be used for custom applications that need to access unstructured data files?",
+    "options": [
+      "A. Scoped URL",
+      "B. File URL",
+      "C. Pre-signed URL",
+      "D. Relative URL"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1266,
+    "question": "When would creating and using a standard view be preferable to using a materialized view?",
+    "options": [
+      "A. The underlying query of the view takes a lot of time to run.",
+      "B. The underlying query of the view is resource-intensive.",
+      "C. The underlying query of the view is run on large data sets.",
+      "D. The view results change often."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1267,
+    "question": "When using a direct share, what privileges does a role need to control access to the objects that are in a share that is using database roles? (Choose two.)",
+    "options": [
+      "A. CREATE PIPE",
+      "B. CREATE STREAM",
+      "C. CREATE TASK",
+      "D. CREATE SHARE",
+      "E. CREATE DATABASE"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "DE"
+  },
+  {
+    "id": 1268,
+    "question": "What actions can be performed by consumers of shared databases? (Choose two.)",
+    "options": [
+      "A. Create a clone of the database.",
+      "B. Edit the comments for the database.",
+      "C. Query Time Travel data on the database.",
+      "D. Create streams on objects in the database.",
+      "E. Query data from the objects in the database."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1269,
+    "question": "A Snowflake user is actively logged into Snowflake when a user-level network policy is assigned to that user. What will Snowflake do if the user's IP address does not match the user-level network policy rules?",
+    "options": [
+      "A. Log the user out.",
+      "B. Deactivate the network policy.",
+      "C. Prevent the user from executing additional queries.",
+      "D. Allow the user to continue until the session or login token expires."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1270,
+    "question": "At what level is the ALLOW_CLIENT_MFA_CACHING parameter configurable in Snowflake?",
+    "options": [
+      "A. User",
+      "B. Session",
+      "C. Account",
+      "D. Virtual warehouse"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1275,
+    "question": "A size X-Small virtual warehouse ran for 90 seconds, and was shut down. The warehouse was then run for another 30 seconds before being shut down again. How many seconds will be billed?",
+    "options": [
+      "A. 90 seconds",
+      "B. 120 seconds",
+      "C. 150 seconds",
+      "D. 180 seconds"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1276,
+    "question": "Which virtual warehouse configuration is recommended specifically for a steady workload that has no execution lag?",
+    "options": [
+      "A. AUTO_RESUME = FALSE",
+      "B. AUTO_SUSPEND = 0",
+      "C. STATEMENT_TIMEOUT_IN_SECONDS = 3600",
+      "D. MIN_CLUSTER_COUNT = 1 -\nMAX_CLUSTER_COUNT = 3"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1277,
+    "question": "Which role allows a Snowflake user to view table-level storage utilization information from the TABLE_STORAGE_METRICS view by default?",
+    "options": [
+      "A. ACCOUNTADMIN",
+      "B. SECURITYADMIN",
+      "C. SYSADMIN",
+      "D. USERADMIN"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1278,
+    "question": "This statement is run: SELECT { 'key' : { 'subkey': 'value' }} mycolumn; What notations will retrieve the 'value' from the VARIANT column? (Choose two.)",
+    "options": [
+      "A. mycolumn.key.subkey",
+      "B. mycolumn.key:subkey",
+      "C. mycolumn:key.subkey",
+      "D. mycolumn['key'].subkey",
+      "E. mycolumn:key:subkey"
+    ],
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "C,E"
+  },
+  {
+    "id": 1279,
+    "question": "Which multi-cluster virtual warehouse setting will help process queued queries as quickly as possible?",
+    "options": [
+      "A. An economy scaling policy",
+      "B. A standard scaling policy",
+      "C. Maximized mode",
+      "D. Auto-scale mode"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1280,
+    "question": "Which Snowflake tool provides detailed execution statistics of a query with no cost to the user?",
+    "options": [
+      "A. Query Profile",
+      "B. Query history",
+      "C. Visualization chart",
+      "D. Query acceleration service"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1282,
+    "question": "Which table type is used in the file processing pipeline to process unstructured data in Snowflake?",
+    "options": [
+      "A. Temporary",
+      "B. Directory",
+      "C. Standard",
+      "D. Transient"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1283,
+    "question": "Which metrics in the QUERY_HISTORY Account _Usage View can be used to assess the pruning efficiency of a query? (Choose two.)",
+    "options": [
+      "A. EXECUTION_TIME",
+      "B. PARTITIONS_TOTAL",
+      "C. COMPILATION_TIME",
+      "D. TOTAL_ELAPSED_TIME",
+      "E. PARTITIONS_SCANNED"
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,E"
+  },
+  {
+    "id": 1284,
+    "question": "How should a data provider securely share Snowflake objects with a data consumer who does not have a Snowflake account?",
+    "options": [
+      "A. Give the consumer owner's rights on the provider's Snowflake account.",
+      "B. Unload the data into the consumer's cloud storage.",
+      "C. Create a reader account for the consumer.",
+      "D. Create and replicate a share, then give the consumer access to the replication."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1285,
+    "question": "When unloading Snowflake relational data to a Parquet file format, why should the PARTITION BY clause be used?",
+    "options": [
+      "A. It will provide a mechanism to encrypt each micro-partition with a unique key.",
+      "B. It will guarantee data integrity by splitting the data into smaller, manageable chunks.",
+      "C. It will increase storage efficiency by automatically compressing data based on access patterns.",
+      "D. It will optimize query performance by filtering relevant partitions without scanning the entire dataset."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1286,
+    "question": "How can a user access information about a query execution plan without consuming virtual warehouse compute resources?",
+    "options": [
+      "A. Use the EXPLAIN function.",
+      "B. Review the Query Profile metrics.",
+      "C. Review the data in the Account_Usage view.",
+      "D. Use the Snowsight dashboard."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1287,
+    "question": "If a query is being used to unload a 1 TB table into a stage, which DML operator will be shown in the Query Profile?",
+    "options": [
+      "A. INSERT",
+      "B. UNLOAD",
+      "C. COPY",
+      "D. UPDATE"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1288,
+    "question": "At what levels can network policies be defined in Snowflake? (Choose two.)",
+    "options": [
+      "A. User",
+      "B. Account",
+      "C. Table",
+      "D. Schema",
+      "E. Database"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,B"
+  },
+  {
+    "id": 1289,
+    "question": "A Snowflake table that is loaded using a Kafka connector has a schema consisting of which two VARIANT columns? (Choose two.)",
+    "options": [
+      "A. RECORD_TIMESTAMP",
+      "B. RECORD_CONTENT",
+      "C. RECORD_KEY",
+      "D. RECORD_SESSION",
+      "E. RECORD_METADATA"
+    ],
+    "correctAnswers": [
+      "B",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "B,E"
+  },
+  {
+    "id": 1290,
+    "question": "When working with table MY_TABLE that contains 10 rows, which sampling query will always return exactly 5 rows?",
+    "options": [
+      "A. SELECT * FROM MY_TABLE SAMPLE SYSTEM (5);",
+      "B. SELECT * FROM MY_TABLE SAMPLE BERNOULLI (5);",
+      "C. SELECT * FROM MY_TABLE SAMPLE (5 ROWS);",
+      "D. SELECT * FROM MY_TABLE SAMPLE SYSTEM (1) SEED (5);"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1291,
+    "question": "How can files in a stage be loaded after the file metadata has expired? (Choose two.)",
+    "options": [
+      "A. Set the LOAD_UNCERTAIN_FILES option to TRU",
+      "B. Remove the files from the stage and reload them.",
+      "C. Set the FORCE parameter to TRU",
+      "D. Truncate the target table and reload the files.",
+      "E. Use the ALTER TABLE...REFRESH command"
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A,C"
+  },
+  {
+    "id": 1292,
+    "question": "How should a Snowflake user access a third-party SaaS service to process unstructured data?",
+    "options": [
+      "A. Use internal functions.",
+      "B. Use external functions.",
+      "C. Use process functions.",
+      "D. Use an API gateway."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1294,
+    "question": "Which command will list all of the dropped accounts in an organization that have not been deleted?",
+    "options": [
+      "A. SHOW MANAGED ACCOUNTS;",
+      "B. SHOW ORGANIZATION ACCOUNTS;",
+      "C. SHOW ORGANIZATION ACCOUNTS HISTORY;",
+      "D. SHOW ORGANIZATION ACCOUNTS LIKE 'myaccounts%';"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1295,
+    "question": "What privileges are required to activate a network policy for an individual user within a Snowflake account?",
+    "options": [
+      "A. A user with a role that has been granted the global ATTACH POLICY privilege",
+      "B. A user with a role that has been granted the CREATE SESSION POLICY privilege",
+      "C. A user with a role that has been granted the CREATE NETWORK POLICY privilege",
+      "D. A user with a role that has been granted the OWNERSHIP privilege on both the user and the network policy"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1296,
+    "question": "How does Snowflake use Multi-Factor Authentication (MFA)?",
+    "options": [
+      "A. MFA is an integrated feature powered by the Duo Security service.",
+      "B. MFA is enabled by default for any user having the ACCOUNTADMIN role.",
+      "C. An MFA login is designed to log in to Snowflake only through Snowsight.",
+      "D. MFA is enabled by default for each user and does not require activation."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1297,
+    "question": "Which command is used to download data from Snowflake to a client machine?",
+    "options": [
+      "A. COPY INTO [location]",
+      "B. PUT",
+      "C. DROP",
+      "D. GET"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1299,
+    "question": "Which Snowflake data governance feature supports the tracking of sensitive data for compliance, discovery, protection, and resource usage?",
+    "options": [
+      "A. Row access policies",
+      "B. Data classification",
+      "C. Object dependencies",
+      "D. Object tagging"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1301,
+    "question": "Which query metric can be used to monitor the health of a large table?",
+    "options": [
+      "A. Clustering depth",
+      "B. Clustering key",
+      "C. Total partition count",
+      "D. Total number of rows"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1302,
+    "question": "What function should be used to convert JSON NULL values to SQL NULL values when loading data into a Snowflake table?",
+    "options": [
+      "A. STRIP_OUTER_ARRAYS",
+      "B. STRIP_NULL_VALUE",
+      "C. FLATTEN",
+      "D. PARSE_JSON"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1303,
+    "question": "What is the recommended way to insert a VARIANT value into a Snowflake table?",
+    "options": [
+      "A. Use a SELECT statement to convert data to a VARIANT data type before inserting it.",
+      "B. Use the TO_VARIANT function in the INSERT statement.",
+      "C. Cast the data to a VARIANT data type within the INSERT statement.",
+      "D. Use a subquery to convert the data to a VARIANT data type and then insert it."
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1304,
+    "question": "Which process does Snowflake follow when a stored procedure with owner's rights is called within a session?",
+    "options": [
+      "A. The procedure will be run with the privileges of the caller.",
+      "B. The owner can set the caller's session variables.",
+      "C. The owner will inherit the caller's current virtual warehouse.",
+      "D. The owner can view the caller's session variables."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1305,
+    "question": "Which view can be used to track the read and write operations that have been performed on a table?",
+    "options": [
+      "A. COPY_HISTORY",
+      "B. ACCESS_HISTORY",
+      "C. QUERY_HISTORY",
+      "D. TASK_HISTORY"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1306,
+    "question": "What object does Snowflake recommend using when planning to unload similarly-formatted data on a regular basis?",
+    "options": [
+      "A. Stream",
+      "B. Task",
+      "C. Storage integration",
+      "D. Named file format"
+    ],
+    "correctAnswers": [
+      ""
+    ],
+    "type": "single",
+    "originalAnswer": ""
+  },
+  {
+    "id": 1308,
+    "question": "Which configuration of the function PARSE_JSON( [expr] ) will retrieve a valid SQL NULL value?",
+    "options": [
+      "A. SELECT parse_json(NULL)",
+      "B. SELECT parse_json('null')",
+      "C. SELECT parse_json('[ null ]')",
+      "D. SELECT parse_json('{\"a\": null}'):a"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1309,
+    "question": "What is the MINIMUM Snowflake edition that supports the periodic rekeying of encrypted data?",
+    "options": [
+      "A. Standard",
+      "B. Enterprise",
+      "C. Business Critical",
+      "D. Virtual Private Snowflake (VPS)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1310,
+    "question": "While preparing to unload data in Snowflake, the file format option can be specified in which commands? (Choose two.)",
+    "options": [
+      "A. GET",
+      "B. CREATE STAGE",
+      "C. PUT",
+      "D. COPY INTO [location]",
+      "E. CREATE PIPE"
+    ],
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "BD"
+  },
+  {
+    "id": 1311,
+    "question": "Which Query Profile operator provides information on pruning efficiency?",
+    "options": [
+      "A. TableScan",
+      "B. ExternalScan",
+      "C. InternalObject",
+      "D. Generator"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1312,
+    "question": "What metadata is stored for each micro-partition? (Choose two.)",
+    "options": [
+      "A. The number of distinct values",
+      "B. The clustering key used in the table",
+      "C. The average depth of values for each of the columns",
+      "D. The range of values for each of the columns in the full table",
+      "E. The minimum and maximum values for each of the columns"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "multiple",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1314,
+    "question": "How is data protected in Snowflake throughout its lifecycle? (Choose two.)",
+    "options": [
+      "A. Users are responsible for encrypting data before uploading to Snowflake.",
+      "B. Snowflake automatically tags and masks Personal Identifiable Information (PII).",
+      "C. Snowflake automatically encrypts data locally before copying the data to the cloud over an encrypted connection.",
+      "D. Snowflake automatically rotates keys pairs regularly, using a hierarchical key model stored in a hardware security module.",
+      "E. Users are responsible for uploading and configuring key pair rotation schedules and key sizes to encrypt stored data."
+    ],
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "CD"
+  },
+  {
+    "id": 1315,
+    "question": "Which Snowflake virtual warehouse configuration enables horizontal scaling?",
+    "options": [
+      "A. Increasing the WAREHOUSE_SIZ",
+      "B. Increasing the MAX_CLUSTER_COUNT.",
+      "C. Increasing the MAX_CONCURRENCY_LEVEL.",
+      "D. Increasing the MIN_CLUSTER_COUNT."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1317,
+    "question": "Which object consumes Snowflake credits for its maintenance?",
+    "options": [
+      "A. Materialized view",
+      "B. View",
+      "C. External table",
+      "D. Table"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1319,
+    "question": "A team is developing a machine learning model by training on the latest Snowflake features. The training is taking much longer than expected to complete. Which step will accelerate the model training?",
+    "options": [
+      "A. Increase the size of the virtual warehouse.",
+      "B. Add additional clusters to the virtual warehouse.",
+      "C. Use a Snowpark-optimized virtual warehouse.",
+      "D. Enable the query acceleration service."
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1327,
+    "question": "What is a fundamental characteristic of Snowflake micro-partitions?",
+    "options": [
+      "A. They can be read directly as files.",
+      "B. They serve as an index for Snowflake tables.",
+      "C. They are sized based on Time Travel requirements.",
+      "D. Once established, they cannot be changed."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1330,
+    "question": "Which Snowflake objects use storage? (Choose two.)",
+    "options": [
+      "A. Regular table",
+      "B. Regular view",
+      "C. Cached query result",
+      "D. Materialized view",
+      "E. External table"
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AD"
+  },
+  {
+    "id": 1332,
+    "question": "Which Snowflake multi-cluster virtual warehouse scaling policy or mode will MINIMIZE query queuing by prioritizing the startup of additional clusters?",
+    "options": [
+      "A. Economy policy",
+      "B. Standard policy",
+      "C. Auto-scale mode",
+      "D. Maximized mode"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1333,
+    "question": "Which default warehouse configuration has the highest precedence whenever a new session is created by a user?",
+    "options": [
+      "A. Default warehouse for the user",
+      "B. Default warehouse in the configuration file of the client utilities",
+      "C. Default warehouse specified on a CLI or in drivers/connectors parameters",
+      "D. Default warehouse of the role assigned to the user"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1334,
+    "question": "What type of authentication is recommended when creating a Snowflake service account that will connect to a third-party application?",
+    "options": [
+      "A. Username and password",
+      "B. Key-pair authentication",
+      "C. Multi-Factor Authentication (MFA)",
+      "D. Single Sign-on (SSO)"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1335,
+    "question": "Which type of query would benefit from enabling the query acceleration service on the virtual warehouse?",
+    "options": [
+      "A. Queries with no filters or aggregation",
+      "B. Queries that are queued in the warehouse",
+      "C. Queries that use more resources than the typical query",
+      "D. Queries that contain a high cardinality GROUP BY expression"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1336,
+    "question": "Which table function will return the output of a previously-run command?",
+    "options": [
+      "A. FLATTEN",
+      "B. QUERY_HISTORY",
+      "C. TASK_HISTORY",
+      "D. RESULT_SCAN"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1337,
+    "question": "How can a relational table be unloaded into a JSON file?",
+    "options": [
+      "A. Use the OBJECT_CONSTRUCT function in conjunction with the COPY INTO [location] command.",
+      "B. Use the COPY INTO [location] command with the file_format set as JSON.",
+      "C. Use the PUT command with the file_format set as JSON.",
+      "D. Use the GET command with the file_format set as JSON."
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1338,
+    "question": "When do Snowflake object owners lose their ability to make grant decisions?",
+    "options": [
+      "A. When the object owner has been granted a database role",
+      "B. When the object owner has been granted an account role",
+      "C. When the object is part of a managed access schema",
+      "D. When the object is part of a regular schema"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1341,
+    "question": "Which JSON paths are considered to be equivalent in Snowflake? (Choose two.)",
+    "options": [
+      "A. src['customer']['EMAIL']",
+      "B. src['CUSTOMER']['Email']",
+      "C. SRC:Customer.Email",
+      "D. src:customer.email",
+      "E. SRC:customer.email"
+    ],
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "type": "multiple",
+    "originalAnswer": "D,E"
+  },
+  {
+    "id": 1343,
+    "question": "What happens when a table or schema with a standard retention period is dropped?",
+    "options": [
+      "A. The object is immediately removed from the system.",
+      "B. The object is instantaneously moved to Fail-safe.",
+      "C. The object is retained but all associated data is immediately purged.",
+      "D. The object is retained for the data retention period."
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  },
+  {
+    "id": 1344,
+    "question": "When cloning tables, which INFORMATION_SCHEMA view will show different columns for owned storage and referenced storage?",
+    "options": [
+      "A. DATABASE_STORAGE_USAGE_HISTORY",
+      "B. STAGE_STORAGE_USAGE_HISTORY",
+      "C. TABLE_STORAGE_METRICS",
+      "D. STORAGE_USAGE"
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "type": "single",
+    "originalAnswer": "C"
+  },
+  {
+    "id": 1345,
+    "question": "Based on a review of a Query Profile, which scenarios will benefit the MOST from the use of a data clustering key? (Choose two.)",
+    "options": [
+      "A. A column that appears most frequently in ORDER BY operations",
+      "B. A column that appears most frequently in WHERE operations",
+      "C. A column that appears most frequently in GROUP BY operations",
+      "D. A column that appears most frequently in AGGREGATE operations",
+      "E. A column that appears most frequently in JOIN operations"
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "type": "multiple",
+    "originalAnswer": "AB"
+  },
+  {
+    "id": 1346,
+    "question": "When working with dimension tables that change frequently, what is the recommended way to manage costs?",
+    "options": [
+      "A. Keep the Time Travel retention period for the dimension tables to 7 days or less.",
+      "B. Make the dimension tables transient with a retention period of 0 days, and backup the table daily to a permanent table. Delete all but the\nlatest backup.",
+      "C. Make the dimension tables transient and back-up the data daily into a permanent table using cloning.",
+      "D. Make the dimension tables permanent with a retention period of 7 days. Replicate the database to a secondary database once a week."
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1347,
+    "question": "What Snowflake privilege should be granted to allow a non-ACCOUNTADMIN access to billing information?",
+    "options": [
+      "A. OPERATE",
+      "B. MONITOR USAGE",
+      "C. OWNERSHIP",
+      "D. USAGE"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1350,
+    "question": "What virtual warehouse feature or setting will reduce the performance impact when running larger-than-average queries, by offloading portions of the query processing work to shared compute resources?",
+    "options": [
+      "A. Using a multi-cluster virtual warehouse",
+      "B. Using the query acceleration service",
+      "C. Using the search optimization service",
+      "D. Disabling auto-suspend"
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "type": "single",
+    "originalAnswer": "B"
+  },
+  {
+    "id": 1351,
+    "question": "Which schema-level objects allow the user to periodically perform an action under specific conditions, based on data within Snowflake?",
+    "options": [
+      "A. Alerts",
+      "B. External tables",
+      "C. Secure views",
+      "D. Materialized views"
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "type": "single",
+    "originalAnswer": "A"
+  },
+  {
+    "id": 1352,
+    "question": "Which privilege must be granted to show data categories in a Data Exchange?",
+    "options": [
+      "A. MONITOR PRIVILEGE",
+      "B. USAGE PRIVILEGE",
+      "C. OWNERSHIP PRIVILEGE",
+      "D. IMPORTED PRIVILEGES"
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "type": "single",
+    "originalAnswer": "D"
+  }
+]
